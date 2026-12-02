@@ -33,9 +33,18 @@ article{
     display:flex;
     flex-direction:column;
     text-align: center;
+    overflow: hidden;
 }
 article ol{
     font-size: 24px;
+}
+article img{
+    display: block;
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    object-fit: cover;
+    object-position: center;
 }
 #left{
     width: 600px;
@@ -44,4 +53,11 @@ article ol{
 #right{
     width: 500px;
     height: 700px;
+}
+article ol a{
+    color: black;
+    text-decoration: underline;
+}
+article ol a:hover{
+    color: darkred;
 }
